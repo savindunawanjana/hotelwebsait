@@ -1,0 +1,21 @@
+[debug] [2025-08-27T17:31:59.398Z] ----------------------------------------------------------------------
+[debug] [2025-08-27T17:31:59.399Z] Command:       /home/savindu/.nvm/versions/node/v22.17.0/bin/node /home/savindu/.nvm/versions/node/v22.17.0/bin/firebase deploy
+[debug] [2025-08-27T17:31:59.399Z] CLI Version:   14.11.1
+[debug] [2025-08-27T17:31:59.399Z] Platform:      linux
+[debug] [2025-08-27T17:31:59.399Z] Node Version:  v22.17.0
+[debug] [2025-08-27T17:31:59.399Z] Time:          Wed Aug 27 2025 23:01:59 GMT+0530 (India Standard Time)
+[debug] [2025-08-27T17:31:59.399Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-08-27T17:31:59.522Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-08-27T17:31:59.522Z] > authorizing via signed-in user (portfoliyosavindu@gmail.com)
+[debug] [2025-08-27T17:31:59.522Z] [iam] checking project gsnwebsaithotel for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2025-08-27T17:31:59.523Z] Checked if tokens are valid: false, expires at: 1756313001023
+[debug] [2025-08-27T17:31:59.523Z] Checked if tokens are valid: false, expires at: 1756313001023
+[debug] [2025-08-27T17:31:59.523Z] > refreshing access token with scopes: []
+[debug] [2025-08-27T17:31:59.524Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-08-27T17:31:59.524Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-27T17:32:00.639Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-08-27T17:32:00.640Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-08-27T17:32:00.649Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/gsnwebsaithotel:testIamPermissions [none]
+[debug] [2025-08-27T17:32:00.649Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/gsnwebsaithotel:testIamPermissions x-goog-quota-user=projects/gsnwebsaithotel
+[debug] [2025-08-27T17:32:00.649Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/gsnwebsaithotel:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}

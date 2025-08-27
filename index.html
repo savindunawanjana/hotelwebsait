@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beach Hotel</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/cssindex.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+      .navbar {
+        background: transparent !important;
+      }
+
+      .navbar-nav a {
+        color: white !important;
+        font-size: 17px;
+        margin-left: 15px;
+        gap: 10px;
+      }
+
+      .carousel-item .box img {
+        width: 462px !important;
+        height: 400px !important;
+      }
+
+      .carousel-item img {
+        height: 85vh !important;
+        object-fit: cover !important;
+      }
+
+      /* =================================== */
+      .cardList {
+        margin-top: 72px;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+        width: 100%;
+        align-items: center;
+        /* background-color: wh; */
+        margin-bottom: 60px;
+      }
+
+      .DiscoveryClass {
+        margin-top: 72px;
+        background-color: whitesmoke;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        height: 100vh;
+      }
+
+      .card {
+        border-top-left-radius: 22% !important;
+        border-bottom-right-radius: 31% !important;
+        border: 1px solid white;
+
+        height: 33rem !important;
+
+        transition: background-color 2s ease-in-out, transform 2s ease-in-out !important;
+      }
+
+      .card:hover {
+        background-color: rgba(88, 11, 65, 0.541);
+        scale: 1.05;
+      }
+
+      .card img {
+        height: 33rem !important;
+        border-top-left-radius: 20% !important;
+      }
+
+      .exploraHotelButtenclass {
+        height: 5vh;
+        width: 13vw;
+        background-color: #c00d0d;
+        border-radius: 15px;
+      }
+
+      .exploraHotelButtenclass {
+        color: wheat;
+        transition: background-color 2s ease-in-out, transform 2s ease-in-out !important;
+      }
+
+      .exploraHotelButtenclass:hover {
+        background-color: rgb(2, 3, 51);
+        scale: 1.05;
+      }
+
+      .card-body .red {
+        background-color: #d81515 !important;
+        height: 40px;
+        width: 150px;
+        border-radius: 20px;
+      }
+
+      .card-body .blue {
+        height: 40px;
+        width: 150px;
+        border-radius: 20px;
+      }
+
+      .card-body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .card-body .buttenclassfromCardlist {
+        display: flex;
+        gap: 7px;
+      }
+      /* buttenclassfromCardlist */
+      @media screen and (max-width: 1270px) {
+        .cardList {
+          display: flex;
+          flex-direction: column;
+          margin-top: 100px;
+          gap: 27px;
+        }
+
+        .buttenclassfromCardlist {
+          display: flex;
+          flex-direction: column;
+          gap: 17px;
+        }
+
+        .DiscoveryClass {
+          height: 198vh;
+        }
+      }
+
+      /* \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ */
+
+      .discover2class {
+        background-color: #d81515;
+      }
+
+      .ripple-button {
+        position: relative;
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        background: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        overflow: visible;
+      }
+
+      /* Play icon */
+      .icon {
+        font-size: 32px;
+        color: red;
+        z-index: 2;
+      }
+
+      /* Ripple waves */
+      .wave {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.5);
+        animation: pulse 2.5s linear infinite;
+        z-index: 1;
+      }
+
+      .wave:nth-child(1) {
+        animation-delay: 0s;
+      }
+      .wave:nth-child(2) {
+        animation-delay: 0.8s;
+      }
+      .wave:nth-child(3) {
+        animation-delay: 1.6s;
+      }
+
+      @keyframes pulse {
+        0% {
+          transform: scale(1);
+          opacity: 0.7;
+        }
+        100% {
+          transform: scale(3);
+          opacity: 0;
+        }
+      }
+
+      .discover2class .box1 {
+        height: 40vh;
+        width: 50%;
+        background-color: rgb(4, 4, 26);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        /* align-items: center; */
+      }
+
+      .discover2class .box1 h1 {
+        color: wheat;
+      }
+      .discover2class .box1 p {
+        color: wheat;
+      }
+
+      .discover2class {
+        display: flex !important;
+      }
+
+      .discover2class .box2 {
+        display: flex;
+        justify-content: center; /* horizontal mid */
+        align-items: center; /* vertical mid */
+        width: 1000px;
+        background-image: url(/assets/imeges/8888.jpg);
+      }
+
+      .discover2class .box2 .ripple-button {
+        position: relative; /* absolute danna epa */
+        top: auto;
+        left: auto;
+      }
+
+      /* ===================================== */
+      .custormerRivies {
+        max-width: 800px; /* carousel width eka limit karanawa */
+        margin: 50px auto; /* center karanawa */
+        padding: 20px;
+        border-radius: 15px;
+        background: #fafafa; /* light background */
+        box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .custormerRivies .carousel-inner {
+        border-radius: 15px;
+        overflow: hidden;
+      }
+
+      .custormerRivies img {
+        border-radius: 15px;
+        object-fit: cover; /* image crop wenna */
+      }
+
+      .custormerRivies .carousel-item {
+        text-align: center;
+      }
+
+      .custormerRivies .carousel-indicators [data-bs-target] {
+        background-color: #ff5e57; /* indicator color */
+      }
+
+      .custormerRivies .carousel-control-prev-icon,
+      .custormerRivies .carousel-control-next-icon {
+        background-color: rgba(0, 0, 0, 0.6); /* arrow bg */
+        border-radius: 50%;
+        padding: 10px;
+      }
+
+      /* ==================foterDiv==================== */
+
+      footer {
+        background-color: rgb(2, 2, 2);
+      }
+
+      .imgfromFoter {
+        background-color: rgb(2, 2, 2);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .imgfromFoter img {
+        width: 15vw;
+        height: 15vw;
+      }
+
+      .firstdetiles {
+        width: 30vw;
+        display: flex;
+        flex-direction: column;
+        /* justify-content: center !important; */
+        gap: 10px;
+        padding-left: 20px;
+        align-items: flex-start;
+      }
+
+      .firstdetiles h1 {
+        font-size: 20px;
+        font-weight: 1000; /* medium weight */
+        display: flex;
+        justify-content: center;
+        /* margin-left: 114px; */
+        /* color: wheat; */
+      }
+
+      .firstdetiles .subdeatilesfromfirstBox {
+        font-size: 20px;
+        font-weight: 1000; /* medium weight */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* color: wheat; */
+      }
+
+      .firstdetiles p {
+        color: wheat;
+      }
+
+      .footerLinks {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 10px;
+        justify-content: center !important;
+      }
+
+      .ms-auto {
+        margin-left: 4vw !important;
+      }
+
+      .deatiles {
+        display: flex;
+        gap: 10px;
+        display: flex;
+        justify-content: space-around;
+      }
+
+      .Secounddetiles {
+        margin-top: 1px;
+        font-size: 20px;
+        font-weight: 1000;
+      }
+
+      .Secounddetiles h1 {
+        display: flex;
+        justify-content: center;
+      }
+
+      .Secounddetiles h1 span {
+        font-size: 20px;
+        font-weight: 1000;
+        margin-left: 60px;
+      }
+
+      .container-fluid {
+        display: flex !important;
+        /* display: block !important; */
+        flex-direction: column !important;
+        justify-content: center !important;
+      }
+      .container-fluid a {
+        text-align: center !important;
+      }
+
+      @media screen and (max-width: 991) {
+        .container-fluid {
+          display: block;
+        }
+      }
+
+      /* ================================ */
+      footer h5 {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      footer p {
+        margin: 3px 0;
+        font-size: 14px;
+      }
+
+      .row {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        padding-left: 26px;
+        text-align: center;
+      }
+
+      .row p {
+        color: wheat;
+      }
+
+      .therdDetiles h1 {
+        font-size: 20px;
+        font-weight: 1000;
+      }
+
+      .endOftheweb {
+        margin-top: 17px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .endOftheweb p {
+        color: rgb(129, 112, 79);
+        font-size: 10px;
+      }
+
+      #back-to-top a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background: #de0202;
+        color: white;
+        border-radius: 50%;
+        text-decoration: none;
+        font-size: 18px;
+        position: fixed;
+        bottom: 100px;
+        right: 20px;
+        z-index: 1000;
+        transition: 0.3s;
+      }
+
+      #back-to-top a:hover {
+        background: #a30101;
+      }
+    </style>
+  </head>
+  <body>
+    <header id="heder">
+      <div id="Logoconteiner">
+        <img id="prof" src="/assets/imeges/LOgoHotel.png" alt="savindusprof" />
+      </div>
+
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <button
+            class="navbar-toggler"
+            id="BurgerButtenId"
+            type="button"
+            aria-controls="navbarNavAltMarkup"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <!-- data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup" -->
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav ms-auto">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+              <a class="nav-link" href="#">Rest & Special Offers</a>
+              <a class="nav-link" href="#">Dining</a>
+              <a class="nav-link" href="#">Facilities</a>
+              <a class="nav-link" href="#">Gallery</a>
+              <a class="nav-link" href="#">Contact Us</a>
+              <a class="nav-link" href="#">Sustainability</a>
+              <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <div class="navePanal">
+      <div class="navbarPanal" id="navbarPanalId">
+        <a class="navItem" aria-current="page" href="#">Home</a>
+        <a class="navItem" href="#">Rest & Special Offers</a>
+        <a class="navItem" href="#">Dining</a>
+        <a class="navItem" href="#">Facilities</a>
+        <a class="navItem" href="#">Gallery</a>
+        <a class="navItem" href="#">Contact Us</a>
+        <a class="navItem" href="#">Sustainability</a>
+      </div>
+    </div>
+
+    <main>
+      <section id="HirowSection">
+        <div
+          id="carouselExampleAutoplaying"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="/assets/imeges/888.jpg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="box controller">
+                <img src="/assets/imeges/LOgoHotel.png" alt="" />
+                <h1>
+                  LUXURUOUS <span style="color: rgb(226, 30, 30)">HOTEL</span>
+                </h1>
+                <div class="buttensduv">
+                  <button id="ExploreHotelBttn" class="btn ExploreHotelBtn">
+                    EXPLORE HOTEL
+                  </button>
+                  <button id="bookaRoomnowbttn" class="btn bookaRoomnowbtn">
+                    BOK A ROOM NOW
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="/assets/imeges/8888.jpg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="box controller">
+                <img src="/assets/imeges/LOgoHotel.png" alt="" />
+                <h1>
+                  LUXURUOUS <span style="color: rgb(226, 30, 30)">HOTEL</span>
+                </h1>
+                <div class="buttensduv">
+                  <button id="ExploreHotelBttn" class="btn ExploreHotelBtn">
+                    EXPLORE HOTEL
+                  </button>
+                  <button id="bookaRoomnowbttn" class="btn bookaRoomnowbt">
+                    BOK A ROOM NOW
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="/assets/imeges/88.jpg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="box controller">
+                <img src="/assets/imeges/LOgoHotel.png" alt="" />
+                <h1>
+                  LUXURUOUS <span style="color: rgb(226, 30, 30)">HOTEL</span>
+                </h1>
+                <div class="buttensduv">
+                  <button id="ExploreHotelBttn" class="btn ExploreHotelBtn">
+                    EXPLORE HOTEL
+                  </button>
+                  <button id="bookaRoomnowbttn" class="btn bookaRoomnowbt">
+                    BOK A ROOM NOW
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="/assets/imeges/7777777.jpg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="box controller">
+                <img src="/assets/imeges/LOgoHotel.png" alt="" />
+                <h1>
+                  LUXURUOUS <span style="color: rgb(226, 30, 30)">HOTEL</span>
+                </h1>
+                <div class="buttensduv">
+                  <button id="ExploreHotelBttn" class="btn ExploreHotelBtn">
+                    EXPLORE HOTEL
+                  </button>
+                  <button id="bookaRoomnowbttn" class="btn bookaRoomnowbt">
+                    BOK A ROOM NOW
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="/assets/imeges/777777.jpg"
+                class="d-block w-100"
+                alt="..."
+              />
+              <div class="box controller">
+                <img src="/assets/imeges/LOgoHotel.png" alt="" />
+                <h1>
+                  LUXURUOUS <span style="color: rgb(226, 30, 30)">HOTEL</span>
+                </h1>
+                <div class="buttensduv">
+                  <button id="ExploreHotelBttn" class="btn ExploreHotelBtn">
+                    EXPLORE HOTEL
+                  </button>
+                  <button id="bookaRoomnowbttn" class="btn bookaRoomnowbt">
+                    BOK A ROOM NOW
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="Aboutclass">
+        <h1 class="mainHeder">About</h1>
+        <div class="paragrafclass">
+          Welcome to GSN Beach Hotel, a charming beachfront escape where the
+          golden sands meet the sparkling waves of the Indian Ocean. Ideally
+          located just a few steps from the beach, our hotel is designed for
+          those who seek peace, comfort, and unforgettable moments by the sea.
+          At GSN Beach Hotel, we believe every guest deserves a blend of luxury
+          and homely warmth. From the moment you arrive, you will be greeted
+          with genuine Sri Lankan hospitality that makes you feel not just like
+          a visitor, but like a part of our family. <br /><br />
+
+          Our rooms are thoughtfully designed to provide breathtaking views of
+          the ocean, ensuring that the soothing sound of the waves accompanies
+          your stay. Guests can enjoy our wide range of modern facilities,
+          including a beachfront restaurant serving fresh seafood and local
+          delicacies, a relaxing swimming pool, and cozy lounging areas perfect
+          for unwinding. <br /><br />
+          Whether you're here for a romantic getaway, a family vacation, or a
+          peaceful solo retreat, GSN Beach Hotel offers the perfect setting to
+          create cherished memories. Spend your mornings walking along the
+          shore, your afternoons exploring nearby cultural attractions, and your
+          evenings watching magical sunsets over the horizon. With every detail
+          carefully crafted, we promise you not just a stay, but an experience
+          of relaxation, adventure, and pure bliss. Come discover the beauty of
+          the coast with us — where every wave tells a story, and every moment
+          becomes a memory.
+        </div>
+
+        <div class="includBoxes">
+          <div class="firstBOx">
+            <h1>LUXURUOUS HOTEL IN THE TOWN</h1>
+            <p>
+              Nestled along the serene coastline, GSN Beach Hotel offers a
+              luxurious escape with fully furnished, air-conditioned Deluxe
+              rooms designed for comfort and style. Each room is equipped with
+              modern amenities including cable TV, complimentary Wi-Fi, tea and
+              coffee facilities, and hot water, ensuring a seamless stay. Our
+              hotel features two spacious banquet halls—the Ocean Pearl Ballroom
+              and the Coral Bloom Ballroom—each accommodating up to 350 guests,
+              perfect for weddings, corporate events, and celebrations.
+              <br /><br />
+              Guests can unwind at our rooftop infinity pool or enjoy
+              breathtaking sunsets from the open-air Sky Lounge, ideal for
+              cocktail evenings and birthday gatherings. Indulge in gourmet
+              cuisine at our signature restaurant, The SeaSalt Table, or sip on
+              handcrafted beverages at The Driftwood Bar. <br /><br />
+              Surrounded by lush gardens and a tranquil terrace, GSN Beach Hotel
+              is your gateway to coastal luxury and unforgettable moments.
+            </p>
+            <button class="buttenClass" id="buttenIdKnowMoreAboutUs">
+              KNOW MORE ABOUT US
+            </button>
+          </div>
+
+          <div class="SecoundBOx">
+            <div class="imgbox">
+              <div class="boxincludImege box1">
+                <img class="img1" src="/assets/imeges/88.jpg" alt="" />
+              </div>
+              <div class="boxincludImege box2">
+                <img class="img2" src="/assets/imeges/888.jpg" alt="" />
+              </div>
+            </div>
+            <div class="imgbox">
+              <div class="boxincludImege box3">
+                <img class="img3" src="/assets/imeges/8888.jpg" alt="" />
+              </div>
+
+              <div class="boxincludImege box4">
+                <img class="img4" src="/assets/imeges/7777777.jpg" alt="" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="DiscoveryClass">
+        <h1>DISCOVERY</h1>
+        <div class="cardList">
+          <!-- ================================== -->
+          <div class="card" style="width: 30rem">
+            <img src="/assets/imeges/88.jpg" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card's content.
+              </p>
+              <div class="buttenclassfromCardlist">
+                <button class="btn btn-primary blue">VIEW DEATILES</button>
+                <button class="btn btn-primary red">BOOK NOW</button>
+                <!-- <a href="#" class="btn btn-primary blue">Go somewhere</a>
+                <a href="#" class="btn btn-primary red">Go somewhere</a> -->
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="width: 30rem">
+            <img src="/assets/imeges/888.jpg" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card's content.
+              </p>
+              <div class="buttenclassfromCardlist">
+                <button class="btn btn-primary blue">VIEW DEATILES</button>
+                <button class="btn btn-primary red">BOOK NOW</button>
+                <!-- <a href="#" class="btn btn-primary blue">Go somewhere</a>
+                <a href="#" class="btn btn-primary red">Go somewhere</a> -->
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="width: 30rem; height: 30rem">
+            <img src="/assets/imeges/8888.jpg" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Card title</h5>
+              <p class="card-text">
+                Some quick example text to build on the card title and make up
+                the bulk of the card's content.
+              </p>
+
+              <div class="buttenclassfromCardlist">
+                <button class="btn btn-primary blue">VIEW DEATILES</button>
+                <button class="btn btn-primary red">BOOK NOW</button>
+                <!-- <a href="#" class="btn btn-primary blue">Go somewhere</a>
+                <a href="#" class="btn btn-primary red">Go somewhere</a> -->
+              </div>
+            </div>
+          </div>
+          <!-- ================================== -->
+        </div>
+
+        <button id="exploraHotelButtenId" class="exploraHotelButtenclass">
+          EXPLORA HOTEL >>
+        </button>
+      </section>
+
+      <!-- <div class="ripple-button">
+          <div class="wave"></div>
+          <div class="wave"></div>
+          <div class="wave"></div>
+          <div class="icon">▶</div>
+        </div> -->
+      <section class="discover2class">
+        <div class="box1">
+          <h1>
+            DISCOVER A <samp style="color: #d81515"> LUXURIOUS</samp>HOTEL
+          </h1>
+          <p>
+            In a move to add more value to Ambalangoda, a star class luxury GSN
+            Beach Hotel was opened by the GSN Team. The newly opened hotel will
+            provide a high standard of hospitality and comfort, offering a
+            perfect blend of luxury and relaxation for all international and Sri
+            Lankan guests.
+          </p>
+
+          <button class="discover2classButten">READ MORE</button>
+        </div>
+
+        <div class="box2">
+          <div class="ripple-button">
+            <div class="wave"></div>
+            <div class="wave"></div>
+            <div class="wave"></div>
+            <div class="icon">▶</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="custormerRivies">
+        <div
+          id="carouselExampleSlidesOnly"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="/assets/imeges/gpt1.png"
+                class="d-block w-100"
+                alt="..."
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="/assets/imeges/gpt3.png"
+                class="d-block w-100"
+                alt="..."
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="/assets/imeges/gpt2.png"
+                class="d-block w-100"
+                alt="..."
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- //////////////////////////////////////////////// -->
+    <footer>
+      <div class="foterDiv">
+        <div class="imgfromFoter">
+          <img src="/assets/imeges/LOgoHotel.png" alt="" />
+        </div>
+        <div class="deatiles">
+          <div class="firstdetiles">
+            <h1><span style="color: red">THE GSN</span></h1>
+            <p>
+              GSN Beach Hotel is the perfect destination to relax and unwind by
+              the breathtaking coastline. Our hotel offers modern facilities,
+              comfortable rooms, and delicious cuisine, ensuring that every
+              moment of your stay is memorable. Surrounded by the soothing sound
+              of the ocean and a peaceful atmosphere, you will experience true
+              serenity. Our friendly staff is dedicated to providing warm
+              hospitality and personalized service to make your holiday special.
+              Whether it's a family getaway, a romantic escape, or a peaceful
+              retreat, GSN Beach Hotel is your ideal choice for an unforgettable
+              beachside experience. 🏖️
+            </p>
+
+            <div class="subdeatilesfromfirstBox">
+              <h1><span style="color: #d81515">WE ACCEPT</span></h1>
+            </div>
+          </div>
+          <div class="Secounddetiles">
+            <h1>
+              <span style="color: red; text-align: center">QUICK LINKS</span>
+            </h1>
+            <nav class="navbar navbar-expand-lg">
+              <div class="container-fluid">
+                <!-- <button
+                  class="navbar-toggler"
+                  id="BurgerButtenId"
+                  type="button"
+                  aria-controls="navbarNavAltMarkup"
+                  aria-expanded="false"
+                  aria-label="Toggle navigation"
+                > -->
+                <!-- data-bs-toggle="collapse"
+            data-bs-target="#navbarNavAltMarkup" -->
+                <!-- <span class="navbar-toggler-icon"></span> -->
+                <!-- </button> -->
+
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                  <div class="navbar-nav ms-auto footerLinks">
+                    <a class="nav-link active" aria-current="page" href="#"
+                      >Home</a
+                    >
+                    <a class="nav-link" href="#">Rest & Special Offers</a>
+                    <a class="nav-link" href="#">Dining</a>
+                    <a class="nav-link" href="#">Facilities</a>
+                    <a class="nav-link" href="#">Gallery</a>
+                    <a class="nav-link" href="#">Contact Us</a>
+                    <a class="nav-link" href="#">Sustainability</a>
+                    <a class="nav-link disabled" aria-disabled="true"
+                      >Disabled</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </nav>
+          </div>
+          <div class="therdDetiles">
+            <h1>
+              <span style="color: red; text-align: center"
+                >Contact Information</span
+              >
+            </h1>
+            <div class="container">
+              <div class="row">
+                <!-- Contact Info -->
+                <div class="col-md-6">
+                  <p><i class="bi bi-telephone-fill"></i> +94 77 123 4567</p>
+                  <p>
+                    <i class="bi bi-envelope-fill"></i> info@gsnbeachhotel.com
+                  </p>
+                  <p>
+                    <i class="bi bi-geo-alt-fill"></i> GSN Beach Hotel, Galle,
+                    Sri Lanka
+                  </p>
+                </div>
+
+                <!-- Meeting Info -->
+                <div class="col-md-6">
+                  <h5 style="color: #ff5e57">Meeting Hours</h5>
+                  <p>📅 Monday - Friday</p>
+                  <p>🕒 9:00 AM - 5:00 PM</p>
+                  <p>📍 Conference Hall A, GSN Beach Hotel</p>
+                </div>
+              </div>
+              <hr class="bg-light" />
+            </div>
+          </div>
+        </div>
+
+        <div class="endOftheweb">
+          <p class="text-center mb-0">
+            &copy; 2025 GSN Beach Hotel | All Rights Reserved
+          </p>
+        </div>
+      </div>
+
+      <!-- <div id="back-to-top" style="display: block">
+        <a href="#">::after</a>
+      </div> -->
+
+      <!-- Back to Top Button -->
+      <!-- <div id="back-to-top">
+        <a href="#">↑ Back to Top</a>
+      </div> -->
+      <!-- Back to Top Button -->
+      <div id="back-to-top">
+        <a href="#"><i class="fas fa-arrow-up"></i></a>
+      </div>
+    </footer>
+
+    <script>
+      window.onscroll = function () {
+        let btn = document.getElementById("back-to-top");
+        if (
+          document.body.scrollTop > 100 ||
+          document.documentElement.scrollTop > 100
+        ) {
+          btn.style.display = "block";
+        } else {
+          btn.style.display = "none";
+        }
+      };
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/indexpage.js"></script>
+  </body>
+</html>

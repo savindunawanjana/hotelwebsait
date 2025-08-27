@@ -1,0 +1,333 @@
+ body {
+        /* background-color: rgb(10, 10, 34); */
+        background-color:white;
+      }
+      /* -------- Header -------- */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+        padding: 10px 20px;
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(5px);
+        border-bottom: 0.1px solid #d8d5cf36;
+      }
+
+      header img {
+        width: 120px;
+        height: auto;
+        border-radius: 15px;
+      }
+
+
+      .navbar-toggler {
+        border: none;
+      }
+      .navbar-toggler-icon {
+        filter: invert(1); /* white icon */
+      }
+
+      .navePanal {
+        background-color: rgb(11, 11, 32);
+      }
+
+      .navbarPanal {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        position: fixed;
+        top: 141px;
+        left: 100%;
+        z-index: 1000;
+        padding: 10px 20px;
+        /* background-color: rgb(11, 11, 32); */
+        background: rgba(0, 0, 0, 0.4);
+        width: 100%;
+        border: 1px solid wheat;
+        border-radius: 10px;
+      }
+
+      .navItem {
+        color: wheat;
+        font-size: 20px;
+        text-decoration: none;
+      }
+
+       @media screen and (max-width: 991px) {
+        .navbarPanal.show {
+          left: 0;
+        }
+      }
+
+      /*----------------------- hirositon/ Carousel -----------------------*/
+
+ #HirowSection {
+        margin-top: 100px; /* header height fix */
+      }
+
+      .carousel-item img {
+        height: 30vh; /* fullscreen height */
+        object-fit: cover;
+        padding-bottom: 1px !important;
+      }
+
+      .carousel-item img {
+        width: 462px !important;
+        /* height: 85vh !important;
+        object-fit: cover !important; */
+      }
+
+      .carousel-item img .d-block .w-100 {
+        width: 462px !important;
+      }
+
+
+      /* text on carousel */
+      .carousel-item .box {
+        position: absolute;
+        top: 57%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        font-size: 3rem;
+        background: transparent;
+        padding: 10px 20px;
+        border-radius: 10px;
+        gap: 15px;
+      }
+
+      
+      .carousel-item .controller {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 67vw !important;
+      }
+
+         .controller .btn {
+        width: 200px;
+        background-color: rgba(4, 177, 33, 0.856);
+        color: wheat;
+        border-radius: 12px;
+        border: 2px solid wheat;
+      }
+
+       @media screen and (max-width: 897px) {
+        .controller h1 {
+          font-size: 25px;
+        }
+        .controller {
+          padding-left: 50vh;
+          padding-right: 50vw;
+        }
+
+        .controller .buttensduv {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 10px;
+        }
+      }
+
+          /*----------------------- About -----------------------*/
+
+         .Aboutclass {
+        background-color: white;
+        margin: 0%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .Aboutclass .paragrafclass {
+        position: relative;
+        z-index: 1;
+        width: 60vw;
+        text-align: center;
+        margin-top: 0px;
+        margin-right: auto;
+        margin-bottom: -62px;
+        margin-left: auto;
+      }
+
+      .Aboutclass .mainHeder {
+        margin-top: 20px;
+      }
+
+      .includBoxes {
+        display: flex;
+        margin-top: 10vh;
+        margin-right: 250px;
+        margin-top: 189px;
+      }
+
+      .includBoxes .firstBOx {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .includBoxes .firstBOx p {
+        width: 30vw;
+        text-align: center;
+      }
+
+      .buttenClass {
+        background: #de0202;
+        color: #fff !important;
+        border-color: #de0202;
+        height: 40px;
+        width: 250px;
+        border-radius: 17px;
+      }
+
+      .SecoundBOx {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        align-items: center;
+        justify-content: center;
+        height: 500px;
+        width: 370px;
+      }
+
+      .SecoundBOx .imgbox {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+
+      .boxincludImege {
+
+      }
+
+     
+
+      .SecoundBOx .imgbox .box1 .img1 {
+        width: 10vw;
+        height: 10vw;
+      }
+
+      .SecoundBOx .imgbox .box2 .img2 {
+        width: 20vw;
+        height: 20vw;
+      }
+
+      .SecoundBOx .imgbox .box3 .img3 {
+        width: 7vw;
+        height: 7vw;
+      }
+      .SecoundBOx .imgbox .box4 .img4 {
+        width: 10vw;
+        height: 10vw;
+      }
+
+    
+
+      .SecoundBOx .imgbox .box1 {
+        display: flex;
+        align-items: flex-end;
+        justify-content: flex-end;
+        height: 90px;
+        width: 150;
+      }
+
+      .SecoundBOx .imgbox .box2 {
+        display: flex;
+        align-items: flex-end;
+        height: 100px;
+        width: 100px;
+      }
+
+      .SecoundBOx .imgbox .box3 {
+        display: flex;
+        justify-content: flex-end;
+        height: 100px;
+        width: 100px;
+      }
+      .SecoundBOx .imgbox .box4 {
+        display: flex;
+        height: 100px;
+        width: 100px;
+      }
+
+      .includBoxes .img1{
+         transition: background-color 2s ease-in-out, transform 2s ease-in-out !important;
+      }
+
+      .includBoxes .img2{
+         transition: background-color 2s ease-in-out, transform 2s ease-in-out !important;
+      }
+
+      .includBoxes .img3{
+         transition: background-color 2s ease-in-out, transform 2s ease-in-out !important;
+      }
+
+      .includBoxes .img4{
+         transition: background-color 2s ease-in-out, transform 2s ease-in-out !important;
+      }
+
+      .includBoxes .img1:hover{
+        scale: 1.05;
+         
+      }
+
+      .includBoxes .img2:hover{
+        scale: 1.05;
+         
+      }
+
+      .includBoxes .img3:hover{
+        scale: 1.05;
+        
+      }
+
+      .includBoxes .img4:hover{
+        scale: 1.05;
+        
+      }
+
+
+      @media screen and (max-width: 990px) {
+        .includBoxes {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+        }
+
+        .includBoxes {
+          display: flex;
+          margin-top: 10vh;
+          margin-right: -10px;
+          margin-top: 189px;
+        }
+      }
+
+
+      /* ==========================DiscoveryClass============================== */
+
+
+  /* .DiscoveryClass {
+        margin-top: 72px;
+        background-color: whitesmoke;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        height: 100vh;
+      } */
+
+        
+
+
+
+
+      
